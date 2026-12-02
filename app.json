@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Hicore Opus28",
+    "slug": "hicore-opus28",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": { "bundleIdentifier": "com.hicore.opus28", "supportsTablet": false },
+    "android": { "package": "com.hicore.opus28" },
+    "plugins": [
+      "expo-secure-store",
+      ["expo-local-authentication", { "faceIDPermission": "Hicore Opus28 uses Face ID to authorise payments." }]
+    ]
+  }
+}
