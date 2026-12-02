@@ -1,0 +1,1 @@
+Hicore Opus28Prototype: simulated Hata + Touch ’n Go
